@@ -9,7 +9,7 @@ import light_html.constant.{LF, INDENT}
  * Html element
  */
 public class Element {
-    let _ident = RandGenerator.randHexStr(size: 32)
+    let _ident = RandGenerator.randLetters(size: 10, twoCases: true)
 
     let _name: String
 
